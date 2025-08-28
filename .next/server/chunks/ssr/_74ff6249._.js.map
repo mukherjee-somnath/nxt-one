@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///media/somnath/Storage/projects/nxt_one/src/app/layout.tsx"],"sourcesContent":["// import Navbar from '../components/Navbar'\n// import Footer from '../components/Footer'\n// import './globals.css'\n\nexport default function RootLayout({ children }: { children: React.ReactNode }) {\n  return (\n    <html lang=\"en\">\n      <body>\n        {/* <Navbar /> */}\n        <main>{children}</main>\n        {/* <Footer /> */}\n      </body>\n    </html>\n  )\n}\n"],"names":[],"mappings":"AAAA,4CAA4C;AAC5C,4CAA4C;AAC5C,yBAAyB;;;;;;;AAEV,SAAS,WAAW,EAAE,QAAQ,EAAiC;IAC5E,qBACE,6WAAC;QAAK,MAAK;kBACT,cAAA,6WAAC;sBAEC,cAAA,6WAAC;0BAAM;;;;;;;;;;;;;;;;AAKf","debugId":null}},
+    {"offset": {"line": 39, "column": 0}, "map": {"version":3,"sources":["file:///media/somnath/Storage/projects/nxt_one/node_modules/.pnpm/next%4015.5.2_react-dom%4019.1.0_react%4019.1.0__react%4019.1.0/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,uMACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0],"debugId":null}}]
+}

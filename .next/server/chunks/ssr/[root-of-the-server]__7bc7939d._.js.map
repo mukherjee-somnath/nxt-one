@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///media/somnath/Storage/projects/nxt_one/src/app/committees/page.tsx"],"sourcesContent":["export default function Committees() {\n  return (\n    <main style={{ padding: '2rem' }}>\n      <h1>Committees Page</h1>\n      <p>Learn more about our college.</p>\n    </main>\n  )\n}"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,6WAAC;QAAK,OAAO;YAAE,SAAS;QAAO;;0BAC7B,6WAAC;0BAAG;;;;;;0BACJ,6WAAC;0BAAE;;;;;;;;;;;;AAGT","debugId":null}}]
+}
